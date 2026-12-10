@@ -1,0 +1,8 @@
+{
+    "device_name": "AIoT-Blind-Assist-v1",
+    "min_confidence": 0.7,
+    "danger_distance_m": 0.8,
+    "log_file": "week1_basics/alert_history.log"
+}
+
+
