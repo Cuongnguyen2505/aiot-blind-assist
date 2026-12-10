@@ -47,7 +47,7 @@ def process_frame(detections, config):
             cnt += 1
         else:
             print(f"[AN TOAN]  {label} cach {dist}m")
-    print ("Trong log_frame co tong so lan phat hien nguy hiem:", cnt)
+    print(f"Trong log_frame co tong so lan phat hien nguy hiem: {cnt}")
 
 
 if __name__ == "__main__":
