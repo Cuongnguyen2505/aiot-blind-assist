@@ -7,3 +7,5 @@ Hệ thống thị giác máy tính hỗ trợ người khiếm thị (cảnh b�
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
+
+
